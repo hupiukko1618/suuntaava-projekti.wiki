@@ -1,0 +1,1 @@
+![](https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-06_15-03-38.png)
