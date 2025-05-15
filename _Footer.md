@@ -6,6 +6,10 @@
 
 ![](https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-07_08-04-24.png)
 
-4. linkitty GitHub:iin
+4. Linkitty GitHub:iin
 
 ![](https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-11_16-49-05.png)
+
+5. Toinen sensoridata
+
+![](https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-06_15-04-50.png)
