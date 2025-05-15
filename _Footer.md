@@ -13,3 +13,19 @@
 5. Toinen sensoridata
 
 ![](https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-06_15-04-50.png)
+
+6.
+
+
+
+7.
+
+
+
+8.
+
+
+
+9. Kerätty data
+
+![](https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-06_15-03-48.png)
