@@ -8,4 +8,4 @@
 
 4. linkitty GitHub:iin
 
-https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-11_16-49-05.png
+![](https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-11_16-49-05.png)
