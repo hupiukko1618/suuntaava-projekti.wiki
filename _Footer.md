@@ -26,3 +26,7 @@
 # 8. Kerätty data
 
 ![](https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-06_15-03-48.png)
+
+
+# Tarvittaessa voin lisätä enemmän selityksiä ja kuvia.
+# Kiitos opettamisesta! :)
