@@ -16,16 +16,13 @@
 
 6.
 
-
+![](https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-06_15-03-53.png)
 
 7.
 
+![](https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-06_15-03-56.png)
 
 
-8.
-
-
-
-9. Kerätty data
+8. Kerätty data
 
 ![](https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-06_15-03-48.png)
