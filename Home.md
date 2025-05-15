@@ -1,1 +1,1 @@
-Welcome to the suuntaava-projekti wiki!
+![](https://github.com/hupiukko1618/suuntaava-projekti/blob/main/2025-05-11_17-45-56.png)
